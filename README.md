@@ -7,7 +7,7 @@ Short, tested lessons on building MCP servers and getting them used. Each one co
 ## Let your assistant read them
 
 ```bash
-claude mcp add scala-labs -- npx -y github:Alessandro114/scala-labs
+claude mcp add scala-labs -- npx -y scala-labs
 ```
 
 Then ask, for example:
@@ -27,7 +27,7 @@ No account, no key. The server only reads the Markdown files in this repo.
 ## Smoke-test your own server
 
 ```bash
-npx -y -p github:Alessandro114/scala-labs mcp-smoke https://mcp.get-scala.com/public/mcp
+npx -y -p scala-labs mcp-smoke https://mcp.get-scala.com/public/mcp
 ```
 
 ```
