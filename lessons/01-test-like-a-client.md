@@ -10,7 +10,7 @@ node examples/mcp-smoke.mjs https://mcp.get-scala.com/public/mcp
 
 `mcp-smoke.mjs` takes a command (stdio) or a URL (Streamable HTTP) and prints the tools a client would see. If a server needs a key, set it in your environment first (bash: `SCORE_API_KEY=your-key node examples/mcp-smoke.mjs npx -y score-mcp-quickstart`; PowerShell: `$env:SCORE_API_KEY="your-key"; node examples/mcp-smoke.mjs npx -y score-mcp-quickstart`).
 
-The script also calls each tool that has required arguments without any: it must be refused with a message that says what is wrong. It exits 1 otherwise, so you can run it in CI.
+The script also calls tools that have required arguments without any: each must be refused with a message that says what is wrong. It exits 1 otherwise, so you can run it in CI. By default it calls only tools marked `readOnlyHint`; `--call-all` calls the others too, so use a test account.
 
 **Protocol note:** the script uses SDK 1.x and the `initialize` handshake of the 2025-11-25 spec. The [2026-07-28 spec](https://modelcontextprotocol.io/specification/2026-07-28/changelog) removes that handshake in favour of stateless requests and `server/discover`. A server that only speaks the new revision will fail this script.
 
