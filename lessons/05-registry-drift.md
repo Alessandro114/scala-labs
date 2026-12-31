@@ -1,6 +1,6 @@
 # Your registry entry goes stale
 
-Publishing to npm does not update the official MCP Registry. We found our own entry still on 1.1.0 while npm was on 1.2.0, and at the time of writing the commands below may still show it.
+Publishing to npm does not update the official MCP Registry. We found our own entry still on 1.1.0 while npm was on 1.2.0; we republished it on 31 December 2026.
 
 Compare the two:
 
