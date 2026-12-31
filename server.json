@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Alessandro114/scala-labs",
+  "description": "Short tested lessons on building and distributing MCP servers, readable by your assistant.",
+  "repository": {
+    "url": "https://github.com/Alessandro114/scala-labs",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "scala-labs",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 {
   "name": "scala-labs",
   "version": "0.1.0",
-  "private": true,
   "description": "Short, tested lessons on building and distributing MCP servers, readable by you or by your AI assistant.",
   "type": "module",
   "bin": {
@@ -31,5 +30,6 @@
     "mcp-server",
     "testing"
   ],
-  "repository": "github:Alessandro114/scala-labs"
+  "repository": "github:Alessandro114/scala-labs",
+  "mcpName": "io.github.Alessandro114/scala-labs"
 }
