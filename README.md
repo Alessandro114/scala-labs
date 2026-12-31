@@ -19,7 +19,7 @@ Then ask, for example:
 Other clients:
 
 ```json
-{ "mcpServers": { "scala-labs": { "command": "npx", "args": ["-y", "github:Alessandro114/scala-labs"] } } }
+{ "mcpServers": { "scala-labs": { "command": "npx", "args": ["-y", "scala-labs"] } } }
 ```
 
 No account, no key. The server only reads the Markdown files in this repo.
