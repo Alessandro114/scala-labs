@@ -37,7 +37,7 @@ OK scala-gateway-public: 5 tools
  ...
 ```
 
-Pass a URL, or the command that starts your server. It lists what a client sees, checks descriptions and error replies, and exits 1 on problems.
+Pass a URL, or the command that starts your server. It lists what a client sees, checks descriptions and error replies, and exits 1 on problems. It calls only tools marked `readOnlyHint` (with no arguments); `--call-all` calls the rest too, so use a test account.
 
 ## Lessons
 

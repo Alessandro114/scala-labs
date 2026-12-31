@@ -16,11 +16,11 @@ for (const dir of ["lessons", "playbook"]) {
 
 const server = new McpServer({ name: "scala-labs", version: "0.1.0" });
 
-server.tool("list_lessons", "List the SCALA Labs lessons and playbooks (id and title).", {}, async () => ({
+server.tool("list_lessons", "List the SCALA Labs lessons and playbooks (id and title).", {}, { readOnlyHint: true }, async () => ({
   content: [{ type: "text", text: [...docs].map(([id, d]) => `${id}: ${d.title}`).join("\n") }],
 }));
 
-server.tool("read_lesson", "Read one lesson or playbook as Markdown.", { id: z.string().describe("An id from list_lessons") }, async ({ id }) => {
+server.tool("read_lesson", "Read one lesson or playbook as Markdown.", { id: z.string().describe("An id from list_lessons") }, { readOnlyHint: true }, async ({ id }) => {
   const doc = docs.get(id);
   return doc
     ? { content: [{ type: "text", text: doc.text }] }

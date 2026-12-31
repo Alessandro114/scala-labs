@@ -46,7 +46,7 @@ try {
     problems += notes.length;
     console.log(` - ${t.name}${notes.length ? `  (${notes.join("; ")})` : ""}`);
   }
-  if (skipped) console.log(`${skipped} tools not called: no readOnlyHint. Add --call-all to call them too (use a test account).`);
+  if (skipped) console.log(`${skipped} ${skipped === 1 ? "tool" : "tools"} not called: no readOnlyHint. Add --call-all to call them too (use a test account).`);
   if (problems) process.exitCode = 1;
   await client.close();
 } catch (err) {
