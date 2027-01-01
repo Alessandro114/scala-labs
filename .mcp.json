@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scala-labs": {
+      "command": "npx",
+      "args": ["-y", "scala-labs"]
+    }
+  }
+}
